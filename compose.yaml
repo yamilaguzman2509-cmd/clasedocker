@@ -1,0 +1,6 @@
+services:
+  clase04:
+    image: clase04
+    build:
+      context: .
+      dockerfile: ./Dockerfile
